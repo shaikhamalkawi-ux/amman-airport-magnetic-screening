@@ -1,0 +1,42 @@
+name: Exact target certificate and public refit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research_tools/**'
+      - 'docs/target-certification/**'
+      - 'endpoint_extension/Source_Reconstructed_Master_44.csv'
+      - '.github/workflows/exact-certificate.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research_tools/**'
+      - 'docs/target-certification/**'
+      - 'endpoint_extension/Source_Reconstructed_Master_44.csv'
+      - '.github/workflows/exact-certificate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify companion file checksums
+        run: sha256sum -c research_tools/SHA256SUMS.txt
+      - name: Install numerical dependency
+        run: python -m pip install numpy==2.3.5
+      - name: Exact certificate independent synthetic oracle
+        run: python research_tools/test_certificate.py
+      - name: Public-input eight-metal refit
+        run: python research_tools/reproduce_amman.py --out "$RUNNER_TEMP/public_refit_results.csv"
