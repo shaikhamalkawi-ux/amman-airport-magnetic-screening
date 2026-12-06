@@ -1,0 +1,3 @@
+# Controlled-input research replay scripts
+
+These selected archived scripts are preserved byte-for-byte from the author-review computational evidence. They require the protected R44, R90, R91 or R92 archives specified in their command-line arguments and embedded checksums; these inputs are deliberately not included. The files document the full scope and algorithm but are not an independently runnable full-public replay. In particular, no private source matrices, alternative LF records, case-level ledgers, third-party publications, or reviewer correspondence are included. Obtain rights-cleared reviewer access separately. Use the parent public refit script and synthetic oracle for executable checks without controlled inputs.

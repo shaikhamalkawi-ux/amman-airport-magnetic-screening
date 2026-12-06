@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Exact source-coherent target and paired laboratory workload demonstration for soil-metal screening research."><title>SoilMag | Target &amp; Assay Certificate</title>
+<style>
+:root{--ink:#172f34;--muted:#52666a;--accent:#096d63;--line:#d8e2e0;--surface:#f3f7f6;--paper:#fff;--warn:#9a5d18}*{box-sizing:border-box}body{margin:0;background:var(--surface);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--accent);text-underline-offset:3px}header{background:#163d40;color:#fff}header .wrap{padding:30px 22px 28px}header a{color:#c0ebe0}h1{font-size:clamp(26px,5vw,42px);line-height:1.1;letter-spacing:-.025em;margin:8px 0 12px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:8px 0}p{margin:0 0 12px}.wrap{max-width:1080px;margin:auto;padding:20px 22px}header .kicker{text-transform:uppercase;font-size:11px;letter-spacing:.14em;color:#bde0da}.muted,small{color:var(--muted)}.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.metrics .card{margin:0}.metric{font-size:29px;line-height:1.25;font-weight:700;letter-spacing:-.025em;font-variant-numeric:tabular-nums}.section{margin:22px 0 10px}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}label{display:block;font-weight:600;font-size:13px}input[type=number],select,textarea{font:inherit;color:var(--ink);width:100%;padding:9px 10px;border:1px solid #aebfbd;border-radius:6px;background:white;margin-top:4px}button{font:inherit;font-weight:600;cursor:pointer;border:1px solid #aebfbd;border-radius:7px;padding:10px 14px;background:white;color:var(--ink)}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}button:hover{filter:brightness(.95)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #44a49d;outline-offset:2px}.buttons{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}textarea{min-height:210px;resize:vertical;font:12px/1.45 ui-monospace,monospace}details summary{font-weight:650;cursor:pointer;padding:5px 0}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:650;color:var(--muted);white-space:nowrap}td.num{text-align:right;font-variant-numeric:tabular-nums}td.ids{overflow-wrap:anywhere;min-width:95px}.rangeChart{max-width:100%;margin:8px 0}.rangeChart svg{width:100%;height:auto}.info{border-left:3px solid var(--accent);padding:10px 13px;background:#f4faf8;margin:12px 0}.error{border-left:3px solid #a32d2d;padding:12px;color:#822424;background:#fff2f0}.steps{font-size:14px;max-width:820px}.steps strong{color:var(--accent)}.tag{display:inline-block;border:1px solid #a5c6c1;border-radius:4px;padding:3px 6px;font-size:12px}.navlinks{font-size:13px;display:flex;gap:16px;flex-wrap:wrap}.limits{font-size:13px}.pill{display:inline-block;background:#e8f2ee;color:#135f56;padding:3px 8px;border-radius:5px;font-size:12px}.foot{padding-bottom:26px}.table-note{font-size:12px;color:var(--muted)}[hidden]{display:none!important}@media(max-width:550px){.wrap{padding:16px 12px}.card{padding:14px}.grid{grid-template-columns:1fr}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.metric{font-size:25px}}
+</style></head><body>
+<header><div class="wrap"><div class="kicker">SoilMag research tools · source-coherent audit</div><h1>Target &amp; Assay Certificate</h1><p>Compare two fixed screening orders under several complete chemical reference representations. See which targets are stable and how source consistency changes the exact decision bounds.</p><div class="navlinks"><a href="https://github.com/shaikhamalkawi-ux/amman-airport-magnetic-screening">GitHub repository</a><a href="../soilmag-select/">Measurement-menu companion</a><a href="https://github.com/shaikhamalkawi-ux/amman-airport-magnetic-screening/tree/main/research_tools">Public reproducibility code</a></div></div></header>
+<main class="wrap"><div class="card"><h2>Try a worked example</h2><p class="steps"><strong>1.</strong> Use the built-in synthetic example. <strong>2.</strong> Change the chemical assay budget or required recall. <strong>3.</strong> Run the certificate and compare the three bounds. Rank 1 is assayed first; a positive saving favors the added-measurement order.</p><p id="datasetLabel" class="tag">Synthetic example · 8 samples · 2 metals · 3 overlapping batches</p><div class="controls"><label>Target fraction (%)<input id="target" type="number" min="1" max="100" value="25"></label><label>Assay budget (%)<input id="budget" type="number" min="1" max="100" value="25"></label><label>Required target recall (%)<input id="recovery" type="number" min="1" max="100" value="75"></label><label>Result release size<select id="release"><option value="1">1 specimen</option><option value="2">2 specimens</option><option value="4">4 specimens</option><option value="8">8 specimens</option></select></label></div><div class="buttons"><button id="run" class="primary">Run certificate</button><button id="reset">Reset example</button><button id="downloadExample">Download example JSON</button><button id="export" disabled>Export result JSON</button></div><div id="pending" class="info" hidden>Inputs changed. Select Run certificate to refresh the result.</div><div id="error" class="error" role="alert" hidden></div><details><summary>Use your own data or inspect the example</summary><p class="muted">Upload or edit a JSON file. Define the same complete panel of metals and specimens in each source, and the same two fixed screening orders for each batch. Overlapping batches share sample IDs. Concentrations must be in documented comparable units. Decimal strings preserve cutoff ties exactly. No missing values are imputed.</p><label for="file">Choose a local JSON file</label><input type="file" id="file" accept=".json,application/json"><label for="data">Input data (editable JSON)</label><textarea id="data" spellcheck="false"></textarea><p class="table-note">The app accepts at most 8 sources, 4 metals, 12 batches, 40 specimens per batch and 80 unique specimens. It stops explicitly if exact enumeration exceeds its limit. Data stay in your browser.</p></details></div>
+<section id="results" aria-live="polite"><div class="grid metrics"><div class="card"><small>Exact specimen-opportunity saving</small><div id="saving" class="metric">—</div><small>Baseline minus added depth</small></div><div class="card"><small>Coherent source-labelled worlds</small><div id="worlds" class="metric">—</div><small>Consistent cutoff tie choices</small></div><div class="card"><small>Joint decision certificate</small><div id="gate" class="metric">—</div><small id="gateDetail"></small></div></div><div class="card section"><h2>Compare the bounds</h2><p class="muted">The loose comparison allows a different source in every batch; the intermediate bound locks the source but allows independent local ties. The exact certificate also requires one global tie priority per metal and source.</p><div id="range" class="rangeChart"></div><div id="explain" class="info"></div><div class="tablewrap"><table><thead><tr><th>Metal</th><th>Exact mean recall change (pp)</th><th>Independent-batch envelope (pp)</th></tr></thead><tbody id="recall"></tbody></table></div></div>
+<div class="card"><h2>Chemical target membership</h2><p>Necessary samples appear in every admitted target list. Ambiguous samples occur in some, but not all, lists. Unsupported combinations arise if ambiguous memberships are incorrectly treated as independent.</p><div class="tablewrap"><table><thead><tr><th>Batch / metal</th><th>Target / budget</th><th>Necessary</th><th>Ambiguous</th><th>Admitted lists</th><th>Unsupported</th></tr></thead><tbody id="targets"></tbody></table></div></div>
+<div class="card"><h2>Source-specific intervals</h2><div class="tablewrap"><table><thead><tr><th>Source</th><th>Worlds</th><th>Saving interval</th><th>Joint passes</th></tr></thead><tbody id="sources"></tbody></table></div></div></section>
+<div class="card limits"><h2>Scientific use and limits</h2><p>Target sets are within-batch upper ranks, not regulatory contamination thresholds. At budget <em>k</em>, recall is the fraction of the upper-<em>h</em> chemical targets recovered. For required recall <em>τ</em>, the retrospective depth is the maximum, across metals, of the position of the required target occurrence, rounded up to the selected release size and capped at the batch size. Positive differences count assay opportunities. In overlapping batches, summed opportunities are not unique specimens, actual laboratory runs or monetary savings.</p><p>A joint pass requires positive aggregate saving and nonnegative equal-batch mean recall change for every metal. The app uses the same two supplied orders for each source and exact finite target sets, including globally consistent cutoff ties. It does not fit models, select a chemical representation as correct, infer a probability or confidence interval, or implement a prospective stopping rule. The example is synthetic, not an empirical result. Use the separately linked reproduction code for the specified public-data refit.</p><p><a href="https://github.com/shaikhamalkawi-ux/amman-airport-magnetic-screening/tree/main/research_tools">Algorithms, tests, reference output and scope</a> · <a href="https://github.com/shaikhamalkawi-ux/amman-airport-magnetic-screening/blob/main/docs/target-certification/index.html">HTML source / download</a></p></div></main>
+<footer class="wrap muted foot">Research demonstration · no account, server-side processing or external libraries · Author-review software companion</footer>
+
+<script id="example-json" type="application/json">
+{
+  "sources": [
+    {
+      "name": "Reference A",
+      "chemistry": {
+        "Zn": {
+          "A": "90",
+          "B": "80",
+          "C": "70",
+          "D": "65",
+          "E": "50",
+          "F": "40",
+          "G": "30",
+          "H": "20"
+        },
+        "Pb": {
+          "A": "30",
+          "B": "75",
+          "C": "90",
+          "D": "80",
+          "E": "65",
+          "F": "50",
+          "G": "40",
+          "H": "20"
+        }
+      }
+    },
+    {
+      "name": "Reference B",
+      "chemistry": {
+        "Zn": {
+          "A": "30",
+          "B": "40",
+          "C": "90",
+          "D": "80",
+          "E": "70",
+          "F": "65",
+          "G": "50",
+          "H": "20"
+        },
+        "Pb": {
+          "A": "90",
+          "B": "80",
+          "C": "30",
+          "D": "40",
+          "E": "50",
+          "F": "65",
+          "G": "70",
+          "H": "20"
+        }
+      }
+    }
+  ],
+  "batches": [
+    {
+      "name": "Batch 1",
+      "baseline": [
+        "F",
+        "C",
+        "E",
+        "D",
+        "A",
+        "B"
+      ],
+      "added": [
+        "F",
+        "C",
+        "E",
+        "B",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "name": "Batch 2",
+      "baseline": [
+        "H",
+        "E",
+        "C",
+        "G",
+        "F",
+        "D"
+      ],
+      "added": [
+        "H",
+        "C",
+        "F",
+        "E",
+        "D",
+        "G"
+      ]
+    },
+    {
+      "name": "Batch 3",
+      "baseline": [
+        "B",
+        "H",
+        "A",
+        "E",
+        "G",
+        "F"
+      ],
+      "added": [
+        "G",
+        "H",
+        "A",
+        "F",
+        "B",
+        "E"
+      ]
+    }
+  ]
+}
+</script>
+<script id="engine">
+/* Source-coherent target audit; finite exact order families, no uncertainty model. */
+function certify(input, options={}) {
+ const fail=m=>{throw new Error(m)}, req=(b,m)=>{if(!b)fail(m)}, lim=50000;
+ const int=(v,name,min,max)=>{req(Number.isInteger(v)&&v>=min&&v<=max,`${name}: integer ${min}–${max} required`);return v};
+ const p=int(options.target??25,'Target percentile',1,100), k=int(options.budget??25,'Budget',1,100), tau=int(options.recovery??75,'Recovery',1,100), release=int(options.release??1,'Release',1,40);
+ const arr=(a,n,max)=>{req(Array.isArray(a)&&a.length>=1&&a.length<=max,`${n}: 1–${max} entries required`);return a};
+ const same=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
+ const key=a=>JSON.stringify(a.slice().sort());
+ const ids=a=>{arr(a,'Sample order',40);req(a.every(x=>typeof x==='string'&&x.trim()===x&&x.length>0&&x.length<=40)&&new Set(a).size===a.length,'Use distinct, nonempty sample IDs');return a};
+ const bs=arr(input?.batches,'Batches',12).map((b,i)=>{const A=ids(b.baseline),B=ids(b.added);req(same(A,B),'The two orders in each batch must contain identical sample IDs');return {name:String(b.name??`Batch ${i+1}`),A,B,n:A.length,h:Math.ceil(A.length*p/100),k:Math.ceil(A.length*k/100)}});
+ const all=Array.from(new Set(bs.flatMap(b=>b.A))).sort();req(all.length<=80,'At most 80 distinct samples');
+ const ss=arr(input?.sources,'Sources',8);req(ss.every(s=>typeof s.name==='string'&&s.name.trim().length>0)&&new Set(ss.map(s=>s.name)).size===ss.length,'Source names must be unique');
+ const metals=Object.keys(ss[0].chemistry??{}).sort();arr(metals,'Metals',4);
+ function dec(x){const a=String(x);req(/^[+-]?\d{1,12}(\.\d{1,12})?$/.test(a),'Use finite decimal strings (up to 12 integer and 12 fractional digits)');const sign=a.startsWith('-')?-1n:1n;const [w,f='']=a.replace(/^[+-]/,'').split('.');return sign*(BigInt(w)*10n**12n+BigInt(f.padEnd(12,'0')))}
+ const chem=ss.map(s=>{req(same(Object.keys(s.chemistry??{}),metals),'Each source must contain the same metals');return metals.map(m=>{const x=s.chemistry[m];req(x&&same(Object.keys(x),all),`Source ${s.name}, ${m}: all samples must be present once`);return new Map(all.map(i=>[i,dec(x[i])]))})});
+ const cmp=(a,b)=>a<b?-1:a>b?1:0, gcd=(a,b)=>b===0n?a:gcd(b,a%b), lcm=(a,b)=>a/gcd(a,b)*b;
+ const D=bs.reduce((d,b)=>lcm(d,BigInt(b.h)),1n), denom=D*BigInt(bs.length);
+ const frac=(n,d)=>{let g=gcd(n<0n?-n:n,d);return `${n/g}/${d/g}`};
+ function choose(n,k){if(k<0||k>n)return 0n;let z=1n;for(let j=1;j<=Math.min(k,n-k);j++)z=z*BigInt(n-j+1)/BigInt(j);return z}
+ function family(v,b){let q=b.A.map(i=>v.get(i)).sort((a,c)=>cmp(c,a))[b.h-1], a=b.A.filter(i=>v.get(i)>q), t=b.A.filter(i=>v.get(i)===q).sort(), k=b.h-a.length;req(choose(t.length,k)<=BigInt(lim),'Too many tied target sets; narrow the input. No approximation was performed.');const out=[];function add(start,selected){if(selected.length===k){const S=new Set([...a,...selected]);out.push({S,edges:selected.flatMap(i=>t.filter(j=>!S.has(j)).map(j=>[i,j]))});return}for(let i=start;i<=t.length-(k-selected.length);i++)add(i+1,[...selected,t[i]])}add(0,[]);return out}
+ let nodes=0;const fams=chem.map(s=>bs.map(b=>s.map(m=>family(m,b))));
+ function depth(order,targets,b){let q=Math.ceil(tau*b.h/100);let d=Math.max(...targets.map(T=>order.map((id,i)=>T.has(id)?i+1:0).filter(Boolean)[q-1]));return Math.min(b.n,release*Math.ceil(d/release))}
+ function local(s,bi){const b=bs[bi],fs=fams[s][bi],out=[];let product=fs.reduce((a,f)=>a*BigInt(f.length),1n);req(product<=BigInt(lim),'Too many joint target sets in one batch');function loop(m,ts){if(m===metals.length){let T=ts.map(x=>x.S),a=depth(b.A,T,b),z=depth(b.B,T,b),ds=T.map(S=>BigInt(b.B.slice(0,b.k).filter(i=>S.has(i)).length-b.A.slice(0,b.k).filter(i=>S.has(i)).length)*(D/BigInt(b.h)));out.push({save:a-z,ds,edges:ts.map(x=>x.edges),a,z});return}for(const f of fs[m])loop(m+1,[...ts,f])}loop(0,[]);return out}
+ const loc=ss.map((s,si)=>bs.map((b,bi)=>local(si,bi)));req(loc.flat().reduce((a,x)=>a+x.length,0)<=lim*4,'Local family is too large');
+ function acyclic(edges){const adj=new Map();for(const [a,b] of edges){if(!adj.has(a))adj.set(a,new Set());adj.get(a).add(b)}const done=new Set(),active=new Set();function visit(x){if(active.has(x))return false;if(done.has(x))return true;active.add(x);for(const y of adj.get(x)??[])if(!visit(y))return false;active.delete(x);done.add(x);return true}return [...adj.keys()].every(visit)}
+ const stat=()=>({lo:null,hi:null,dl:metals.map(()=>null),du:metals.map(()=>null),worstLo:null,worstHi:null,count:0,pass:0});
+ function update(a,s,ds){a.lo=a.lo===null?s:Math.min(a.lo,s);a.hi=a.hi===null?s:Math.max(a.hi,s);ds.forEach((d,m)=>{a.dl[m]=a.dl[m]===null||d<a.dl[m]?d:a.dl[m];a.du[m]=a.du[m]===null||d>a.du[m]?d:a.du[m]});const w=ds.reduce((x,y)=>x<y?x:y);a.worstLo=a.worstLo===null||w<a.worstLo?w:a.worstLo;a.worstHi=a.worstHi===null||w>a.worstHi?w:a.worstHi;a.count++;if(s>0&&w>=0n)a.pass++}
+ const exact=stat(), bySource=[];
+ for(let si=0;si<ss.length;si++){
+  const st=stat();function search(bi,s,ds,es){if(++nodes>lim*5)fail('Exact search limit exceeded; reduce batch count or ties. No sampled result is shown.');if(bi===bs.length){req(exact.count<lim,'Exact world limit exceeded');update(st,s,ds);update(exact,s,ds);return}for(const x of loc[si][bi]){let next=es.map((e,m)=>e.concat(x.edges[m]));if(next.every(acyclic))search(bi+1,s+x.save,ds.map((d,m)=>d+x.ds[m]),next)}}search(0,0,metals.map(()=>0n),metals.map(()=>[]));req(st.count>0,'No coherent target world');bySource.push({source:ss[si].name,worlds:st.count,pass:st.pass,saving:[st.lo,st.hi]})}
+ function relaxed(choices){let lo=0,hi=0,dl=metals.map(()=>0n),du=metals.map(()=>0n);for(const x of choices){let s=stat();for(const v of x)update(s,v.save,v.ds);lo+=s.lo;hi+=s.hi;dl=dl.map((v,m)=>v+s.dl[m]);du=du.map((v,m)=>v+s.du[m])}return {lo,hi,dl,du}}
+ const sc=loc.map(relaxed), loose=relaxed(bs.map((_,bi)=>loc.flatMap(s=>s[bi]))), sl={lo:Math.min(...sc.map(x=>x.lo)),hi:Math.max(...sc.map(x=>x.hi)),dl:metals.map((_,m)=>sc.map(x=>x.dl[m]).reduce((a,b)=>a<b?a:b)),du:metals.map((_,m)=>sc.map(x=>x.du[m]).reduce((a,b)=>a>b?a:b))};
+ req(loose.lo<=sl.lo&&sl.lo<=exact.lo&&exact.hi<=sl.hi&&sl.hi<=loose.hi,'Internal saving containment error');for(let m=0;m<metals.length;m++)req(loose.dl[m]<=sl.dl[m]&&sl.dl[m]<=exact.dl[m]&&exact.du[m]<=sl.du[m]&&sl.du[m]<=loose.du[m],'Internal recall containment error');
+ const targetRows=[];
+ for(let bi=0;bi<bs.length;bi++)for(let m=0;m<metals.length;m++){const fam=new Map();for(let si=0;si<ss.length;si++)for(const t of fams[si][bi][m]){let v=[...t.S].sort();fam.set(key(v),v)}const ts=[...fam.values()],possible=bs[bi].A.filter(i=>ts.some(t=>t.includes(i))).sort(),necessary=possible.filter(i=>ts.every(t=>t.includes(i))),looseCount=choose(possible.length-necessary.length,bs[bi].h-necessary.length);targetRows.push({batch:bs[bi].name,metal:metals[m],n:bs[bi].n,h:bs[bi].h,k:bs[bi].k,necessary,ambiguous:possible.filter(i=>!necessary.includes(i)),targets:ts.length,unsupported:String(looseCount-BigInt(ts.length))})}
+ const range=s=>({saving:[s.lo,s.hi],recall:metals.map((m,i)=>({metal:m,lo:frac(s.dl[i],denom),hi:frac(s.du[i],denom)}))});
+ return {options:{target:p,budget:k,recovery:tau,release},batches:bs.length,metals,exact:{...range(exact),worlds:exact.count,passing:exact.pass,gate:exact.pass===exact.count?'universal':exact.pass?'conditional':'none',worst:[frac(exact.worstLo,denom),frac(exact.worstHi,denom)]},sourceCoherent:range(sl),independentBatch:range(loose),bySource,targetRows};
+}
+if(typeof module!=='undefined')module.exports={certify};
+</script>
+<script>
+(()=>{const $=x=>document.getElementById(x), sample=JSON.parse($('example-json').textContent);let last=null;
+const opt=()=>Object.fromEntries(['target','budget','recovery','release'].map(x=>[x,Number($(x).value)]));
+function text(id,s){$(id).textContent=s}const pp=x=>{let [n,d]=x.split('/').map(Number);return (100*n/d).toFixed(2)};const ppRange=(a,b)=>`${pp(a)} to ${pp(b)}`;const showRange=a=>`${a[0]} to ${a[1]}`;
+function rows(id,rr){const el=$(id);el.replaceChildren();for(const vals of rr){const tr=document.createElement('tr');for(const v of vals){const td=document.createElement('td');td.textContent=String(v);td.className='ids';tr.appendChild(td)}el.appendChild(tr)}}
+function chart(r){const ns='http://www.w3.org/2000/svg',div=$('range');div.replaceChildren();let s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','0 0 720 150');s.setAttribute('role','img');s.setAttribute('aria-label','Three assay saving intervals; zero is no change');let intervals=[['Independent batches',r.independentBatch.saving,'#9aa9ac'],['One source, local ties',r.sourceCoherent.saving,'#437c83'],['Global exact',r.exact.saving,'#096d63']];let a=Math.min(0,...intervals.map(x=>x[1][0])),b=Math.max(0,...intervals.map(x=>x[1][1]));if(a===b){a--;b++}const X=v=>245+(v-a)/(b-a)*435;function e(type,attrs,t){let n=document.createElementNS(ns,type);for(let [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(t!==undefined)n.textContent=t;s.appendChild(n)}e('line',{x1:X(0),x2:X(0),y1:6,y2:133,stroke:'#617476','stroke-dasharray':'4 4'});intervals.forEach(([name,v,c],i)=>{const y=25+i*43;e('text',{x:5,y:y-4,'font-size':13,fill:'#172f34'},name);e('text',{x:5,y:y+13,'font-size':12,fill:'#52666a'},showRange(v));e('line',{x1:X(v[0]),x2:X(v[1]),y1:y,y2:y,stroke:c,'stroke-width':8,'stroke-linecap':'round'});e('circle',{cx:X(v[0]),cy:y,r:4,fill:c});e('circle',{cx:X(v[1]),cy:y,r:4,fill:c})});e('text',{x:X(0),y:147,'text-anchor':'middle','font-size':12,fill:'#52666a'},'0');div.appendChild(s)}
+function compute(){last=null;$('export').disabled=true;$('error').hidden=true;$('pending').hidden=true;try{const input=JSON.parse($('data').value),r=certify(input,opt());last={input,result:r};$('results').hidden=false;text('saving',showRange(r.exact.saving));text('worlds',r.exact.worlds.toLocaleString());text('gate',r.exact.gate==='universal'?'Universal pass':r.exact.gate==='conditional'?'Conditional':'No joint pass');text('gateDetail',`${r.exact.passing} of ${r.exact.worlds} worlds pass both conditions`);chart(r);text('explain',`Exact saving: ${showRange(r.exact.saving)}. Independent-batch envelope: ${showRange(r.independentBatch.saving)}. ${r.exact.saving[0]>r.independentBatch.saving[0]||r.exact.saving[1]<r.independentBatch.saving[1]?'Source/tie consistency excludes some relaxed endpoints.':'The saving endpoints coincide in this example; inspect recall bounds and target memberships.'}`);rows('recall',r.exact.recall.map((x,i)=>[x.metal,ppRange(x.lo,x.hi),ppRange(r.independentBatch.recall[i].lo,r.independentBatch.recall[i].hi)]));rows('targets',r.targetRows.map(t=>[`${t.batch} / ${t.metal}`,`${t.h} / ${t.k} of ${t.n}`,t.necessary.join(', ')||'None',t.ambiguous.join(', ')||'None',t.targets,t.unsupported]));rows('sources',r.bySource.map(x=>[x.source,x.worlds,showRange(x.saving),x.pass]));$('export').disabled=false;text('datasetLabel',$('data').value===JSON.stringify(sample,null,2)?'Synthetic worked example':`User input · ${input.sources.length} sources · ${input.batches.length} batches`)}catch(e){$('results').hidden=true;$('error').hidden=false;text('error',e.message||String(e))}}
+function reset(){$('data').value=JSON.stringify(sample,null,2);$('target').value=25;$('budget').value=25;$('recovery').value=75;$('release').value=1;compute()}
+function download(o,name){let u=URL.createObjectURL(new Blob([JSON.stringify(o,null,2)+'\n'],{type:'application/json'}));let a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+$('run').addEventListener('click',compute);$('reset').addEventListener('click',reset);$('downloadExample').addEventListener('click',()=>download(sample,'synthetic_target_example.json'));$('export').addEventListener('click',()=>last&&download(last,'target_certificate.json'));$('file').addEventListener('change',async e=>{if(e.target.files[0]){$('data').value=await e.target.files[0].text();compute()}});for(const id of ['target','budget','recovery','release','data'])$(id).addEventListener('input',()=>{$('export').disabled=true;last=null;$('results').hidden=true;$('pending').hidden=false;});reset()})();
+</script>
+</body></html>

@@ -1,0 +1,40 @@
+# Research companion: exact target and assay bounds
+
+This author-review companion supports *Mathematical Modeling and Exact Bounds for Magnetic Soil-Metal Screening and Chemical Assay Savings*. It is a code/data release, not a journal publication or acceptance. The public scope extends the original historical reproduction release without replacing its frozen inputs or algorithms.
+
+## Reproduce actual public-data results
+
+From the repository root (Python 3.11+ with NumPy):
+
+```sh
+python -m pip install numpy
+python research_tools/reproduce_amman.py
+```
+
+`reproduce_amman.py` checks the original, already-public reconstructed Amman source table (SHA-256 `e1804049d7e2819e8b1228eb55db81524caaa18cb6d4745000c20d3ce609d105`), admits the same 43 paired specimens, uses eight non-Cd targets, 45 overlapping held-out two-number-block pairs, eight candidate OLS configurations, the REC/MAE training-only selector and exact integer midrank aggregation. It refits the reconstructed LF representation under four contrast treatments and checks all **288 aggregate workload rows** against `r94_reconstructed_reference.csv`. The 1,080 selected outer policies, not independent field samples, use three measurement-access menus. Reference rows use rational strings for exact recall changes. The script writes a new `public_refit_results.csv` outside the reference file. The reproduced subset has 0/288 joint passes. These are retrospective computational comparisons, not measurements of monetary savings.
+
+`r94_aggregate_reference.csv` records all 576 R94 aggregate workload rows, including the alternate LF representation. The full table is provided for traceability; only the 288 reconstructed-source rows have a self-contained public-input refit in this companion. `r91_depth_summary.csv` and `r91_recall_summary.csv` provide source-coherent finite-family aggregate bounds without sample-level witness data. `r91_full_cohort_target_counts.csv` contains counts only. These are author-owned derived results, not new independent observations. `controlled_replay/` holds selected archived research scripts whose protected input archives are **not** distributed here; the scripts cannot independently establish a complete public replay. The full controlled replay and external third-party sample-level evidence remain subject to lawful reviewer access and source rights.
+
+## Interactive demonstrations
+
+- [Target & Assay Certificate source](../docs/target-certification/index.html): download the self-contained HTML using GitHub's download control and open it in a modern browser. Its built-in example is synthetic. No installation or server is required. The default example has 8 specimens, 2 metals, 2 complete reference representations, and 3 overlapping batches. At 25% target and budget, 75% recovery and release size 1, the independent-batch saving envelope is [-2,1]; the globally coherent interval is [-1,0]. These numbers are illustrative, not study results.
+- [SoilMag Select v1.1 source](../docs/soilmag-select/index.html): the previously released measurement-menu companion. Its prior scope and license notices remain unchanged.
+- The intended GitHub Pages URLs are `https://shaikhamalkawi-ux.github.io/amman-airport-magnetic-screening/target-certification/` and `https://shaikhamalkawi-ux.github.io/amman-airport-magnetic-screening/soilmag-select/`. They become hosted links only when Pages is enabled for main /docs. At the companion's creation, repository metadata reported Pages disabled. The source/download links above work independently of that configuration.
+
+The new certificate accepts complete chemistry by source and metal, with two fixed screening orders per batch. It requires a single source across batches and metals; for each source/metal, a consistent tie refinement across overlapping batches exists exactly when the induced selected-before-unselected graph on cutoff ties is acyclic. It enumerates distinct source-labelled target-set signatures, not all strict rankings, and computes paired workload endpoints and equal-batch recall changes with exact integer/rational arithmetic. The fixed-order app does not reproduce all source-dependent refits in the research archive. Its limits are 8 sources, 4 metals, 12 batches, 40 specimens per batch, 80 distinct specimens, 50,000 exact worlds and bounded search. It fails closed if these are exceeded; no sampling replaces exact enumeration. Data entered in the app stay in the browser. The output is not a hazard classification, instrument validation, confidence interval or prospective stopping guarantee.
+
+### Check the application
+
+Requires Python standard library and Node.js (18+):
+
+```sh
+python research_tools/test_certificate.py
+```
+
+The independent oracle enumerates all globally consistent full tie refinements for 101 synthetic small instances and compares the exact and relaxed bounds, target memberships, coherent world counts and joint gates. Local Chromium document tests checked default output, changing options, reset, invalid-input handling, export and mobile overflow. No hosted browser test is claimed until the site is activated.
+
+### Scope, citations and rights
+
+Read the repository's existing `LICENSING.md` and `PUBLIC_RELEASE_POLICY.md`. New original software is MIT; new author-owned aggregate data and documentation are CC BY 4.0. Third-party files keep their own rights. Existing study data are referenced at their pinned public revision, not copied or changed. The unresolved Cd source discrepancy remains disclosed: the earlier public workbook is preserved as recorded and is not a certified corrected chemical reference. This companion does not authorize redistribution of original private theses, external datasets, reviewer correspondence, or protected raw archives. Cite the repository commit and the existing campaign-source citations. Do not present the historical original data as a corrected Cd record or the software example as an observed experiment.
+
+`SHA256SUMS.txt` in this directory covers the new companion files by path from the repository root. The original repository checksum manifest is historical and does not describe later README or companion changes.

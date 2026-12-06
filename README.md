@@ -47,3 +47,12 @@ The campaign article and 2022 Yarmouk University master's thesis are ordinary sc
 ## Licenses and citation
 
 Original software: MIT. Author-owned research data and documentation: CC BY 4.0. Licenses apply to separate components, not as alternatives for all files. Third-party rights remain unchanged. See [LICENSING.md](LICENSING.md) and [CITATION.cff](CITATION.cff).
+
+
+## Extended research companion: exact target and assay bounds
+
+For the restricted eight-metal author-review study, see [public reproducibility code, aggregate ledgers and scope](research_tools/README.md). The independent public-input refit reproduces 288/288 archived R94 aggregate workload rows from the reconstructed Amman table without cadmium or protected archives. The original workbook remains preserved as recorded; its Cd reporting discrepancy is unresolved and it must not be treated as an adjudicated corrected reference.
+
+**Interactive application:** [Target & Assay Certificate (download HTML)](docs/target-certification/index.html) with an automatically loaded synthetic worked example and an exact finite-source / common-tie certificate. The earlier [SoilMag Select v1.1](docs/soilmag-select/index.html) remains available. Both run locally in a browser after downloading their HTML files. The intended hosted application is [GitHub Pages](https://shaikhamalkawi-ux.github.io/amman-airport-magnetic-screening/target-certification/); hosting requires Pages enabled for main /docs and was disabled at companion release. The HTML download links remain available regardless of hosting status.
+
+The new public subset and tests are separate from the historical release. The existing SHA256SUMS.txt pertains to its historical snapshot, and [research_tools/SHA256SUMS.txt](research_tools/SHA256SUMS.txt) records the new companion files. Full public replay of all scientific extensions, source reconciliation and prospective validation are not claimed.

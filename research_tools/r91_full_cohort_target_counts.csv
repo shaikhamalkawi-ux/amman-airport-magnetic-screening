@@ -1,0 +1,2 @@
+batch,n,h,distinct_targets,necessary,possible,ambiguous,loose_combinations,spurious,max_replaced
+FULL43,43,11,2,7,15,8,70,68,4
