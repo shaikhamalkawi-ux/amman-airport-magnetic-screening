@@ -60,3 +60,7 @@ The new public subset and tests are separate from the historical release. The ex
 ## Extended mathematical and source-order audits (December 2026)
 
 The [extended reproducibility companion](research_tools/extended_audits/README.md) includes later finite exact-bound checks, the source-order audit with lawfully obtained article input, archived aggregate sensitivity records, and the three aggregate-plot generators used in the final editorial review. The original data, historical release, previous public refit, and browser applications are preserved. The current paper remains an author-review candidate. Protected inputs and draft manuscripts are not distributed.
+
+## Standalone certificate v2.1 — Excel input and latest mathematical audits
+
+[Open the current application directly](https://shaikhamalkawi-ux.github.io/amman-airport-magnetic-screening/target-certification/) · [Standalone HTML](docs/target-certification/index.html) · [Excel example workbook](docs/target-certification/SoilMag_Example.xlsx) · [User guide](docs/target-certification/README.md). The built-in synthetic example runs immediately. A single XLSX workbook contains the reference chemistry and two fixed screening orders. The new optional weight-ratio, cost-bound and source-order diagnostics are tied to the existing exact certificate and latest public audit methods. No scientific result, original study data, or legacy measurement-menu application is replaced. The previous v2.0 remains available at commit `ddd21598833fe710af758fce2e028101b8cf7d4d`.

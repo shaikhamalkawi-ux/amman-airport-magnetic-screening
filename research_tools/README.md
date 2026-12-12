@@ -1,6 +1,6 @@
 # Research companion: exact target and assay bounds
 
-This author-review companion supports *Mathematical Modeling and Exact Bounds for Magnetic Soil-Metal Screening and Chemical Assay Savings*. It is a code/data release, not a journal publication or acceptance. The public scope extends the original historical reproduction release without replacing its frozen inputs or algorithms.
+This author-review companion supports *Evaluating Additional Magnetic Measurements for Soil-Metal Screening: Exact Paired Bounds on Chemical Assay Savings*. It is a code/data release, not a journal publication or acceptance. The public scope extends the original historical reproduction release without replacing its frozen inputs or algorithms.
 
 ## Reproduce actual public-data results
 
@@ -16,6 +16,8 @@ python research_tools/reproduce_amman.py
 `r94_aggregate_reference.csv` records all 576 R94 aggregate workload rows, including the alternate LF representation. The full table is provided for traceability; only the 288 reconstructed-source rows have a self-contained public-input refit in this companion. `r91_depth_summary.csv` and `r91_recall_summary.csv` provide source-coherent finite-family aggregate bounds without sample-level witness data. `r91_full_cohort_target_counts.csv` contains counts only. These are author-owned derived results, not new independent observations. `controlled_replay/` holds selected archived research scripts whose protected input archives are **not** distributed here; the scripts cannot independently establish a complete public replay. The full controlled replay and external third-party sample-level evidence remain subject to lawful reviewer access and source rights.
 
 ## Interactive demonstrations
+
+**Current certificate v2.1:** [Open directly](https://shaikhamalkawi-ux.github.io/amman-airport-magnetic-screening/target-certification/) · [Download standalone HTML](../docs/target-certification/index.html) · [Excel example workbook](../docs/target-certification/SoilMag_Example.xlsx). The new single-workbook XLSX input, exact common-weight thresholds, hypothetical cost cap and source-order diagnostics use the same fixed-order certificate. The expanded input limits are eight metals and 45 batches, subject to the same fail-closed exact-search limits. See the [v2.1 user guide](../docs/target-certification/README.md) and [later public proof/source audits](extended_audits/README.md). The historical v2.0 description below is retained for provenance; it describes the previous version's interface and capacity.
 
 - [Target & Assay Certificate source](../docs/target-certification/index.html): download the self-contained HTML using GitHub's download control and open it in a modern browser. Its built-in example is synthetic. No installation or server is required. The default example has 8 specimens, 2 metals, 2 complete reference representations, and 3 overlapping batches. At 25% target and budget, 75% recovery and release size 1, the independent-batch saving envelope is [-2,1]; the globally coherent interval is [-1,0]. These numbers are illustrative, not study results.
 - [SoilMag Select v1.1 source](../docs/soilmag-select/index.html): the previously released measurement-menu companion. Its prior scope and license notices remain unchanged.
