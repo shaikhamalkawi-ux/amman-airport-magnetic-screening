@@ -1,0 +1,28 @@
+{
+  "archives": {
+    "Gharram_R44_Integrated_AuthorReview_PRIVATE.zip": {
+      "sha256": "f3ca100177a220faaa722650526bc89a5f9e9a4d7960aa3d373e5f24fc209c9a",
+      "bytes": 23249910,
+      "access": "PRIVATE; locator only, not permission to share"
+    },
+    "Gharram_R77_NewChat_Transfer_PRIVATE.zip": {
+      "sha256": "797be30e2aef5f2e7a05e2d90e84ea95eab2e2cb9c64c838989f4b4d3d529724",
+      "bytes": 66265614,
+      "access": "PRIVATE; locator only, not permission to share"
+    },
+    "Gharram_R78_PairedDecisionAudit_PRIVATE.zip": {
+      "sha256": "2076a5bcf89b4b66f7a7a7092ec3413c67d44ab1a8971f84f7fd15c031df6839",
+      "bytes": 82088,
+      "access": "PRIVATE; locator only, not permission to share"
+    },
+    "Gharram_Current_NewChat_Transfer_20261209.zip": {
+      "sha256": "e84ef7a2965322d95db28e8cfd716fccf5c9f3358be1fe0bf3e8e41f8f1eb440",
+      "bytes": 44033597,
+      "access": "PRIVATE; locator only, not permission to share"
+    }
+  },
+  "nested_in_transfer": {
+    "Gharram_R94_ExactRankWorkloadClosure_AUTHOR_REVIEW_PRIVATE.zip": "a722f6643b7593ff47a85eaa655cd163427ea402921677c41042660119239c7c",
+    "35a_R92_CadmiumIndependentScientificCore_RESEARCH_ONLY.zip": "eae54fce1e5e5f5671213efc344a636d2cea461691448a3ad8ae6d8a6abeee39"
+  }
+}

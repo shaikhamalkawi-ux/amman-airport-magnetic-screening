@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "archive_count": 4,
+  "nested_archive_count": 2,
+  "R94": {
+    "checks": {
+      "R92_manifest": 23,
+      "aggregate_cells": 576,
+      "all_release_cells": 144,
+      "all_release_pass": 0,
+      "archive_quarter_orders": 2160,
+      "fit_order_checks": 1573,
+      "gate_pass": 0,
+      "independent_depth": 6480,
+      "prediction_cells": 108888,
+      "quarter_fields": 21600,
+      "release_checks": 25920,
+      "unique_targets": 2880
+    },
+    "max_prediction_error": 3.552713678800501e-15,
+    "status": "PASS"
+  },
+  "R94_result_byte_matches": {
+    "depths_PRIVATE.csv": true,
+    "summary.csv": true,
+    "QA.json": true,
+    "all_release_summary.csv": true,
+    "paired_batch_PRIVATE.csv": true,
+    "orders_PRIVATE.csv": true
+  },
+  "R78_result_byte_matches": 8,
+  "R78": {
+    "archived_depth_pairs_verified": 11808,
+    "cap_rows": 86,
+    "depth_rows": 5904,
+    "enumerated_joint_assignments": 4317,
+    "input_manifest_entries": 75,
+    "matched_pairs": 492,
+    "max_joint_membership_assignments": 21,
+    "nested_archives": 3,
+    "paired_depth_state_oracle_checks": 1476,
+    "paired_recall_oracle_checks": 4638,
+    "recall_rows": 4278,
+    "scope": "exact fixed-order shared cutoff membership audit; not raw measurement uncertainty; overlapping batches are outer envelopes; no retraining",
+    "status": "PASS",
+    "summary_rows": 1032,
+    "synthetic_antisymmetry_checks": 360,
+    "synthetic_cases": 120,
+    "synthetic_state_checks": 360,
+    "transfer_sha256": "797be30e2aef5f2e7a05e2d90e84ea95eab2e2cb9c64c838989f4b4d3d529724",
+    "witness_checks": 11808
+  },
+  "scope": "R94 frozen-selection workload replay and R78 shared-target fixed-order audit only; not a complete historical refit or new empirical experiment",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]"
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Synthetic exhaustive finite boundary verification; recorded S1 block sizes only for budget enumeration. No empirical refit, no field validation, no proof by testing.",
+  "checks": {
+    "single_metal_cutoff_endpoints": 5855,
+    "single_metal_depth_pairs": 2987,
+    "release_and_separate_worst_bounds": 14923,
+    "two_metal_state_sets": 900,
+    "weight_sign_exact": 15620,
+    "cost_cap_boundary": 270
+  },
+  "sum_checks": 40555,
+  "budget": {
+    "batches": 45,
+    "breakpoints": 28,
+    "open_intervals": 27,
+    "distinct_vectors": 28
+  },
+  "counterexamples": {
+    "separate_worst_difference": 0,
+    "paired_range": [
+      -1,
+      1
+    ],
+    "overlap_outer": [
+      -2,
+      2
+    ],
+    "overlap_coherent_values": [
+      0
+    ],
+    "cross_metal_product_states": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "cross_metal_constrained_states": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "attainable_values_with_gap": [
+      -2,
+      2
+    ]
+  }
+}

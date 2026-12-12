@@ -1,0 +1,105 @@
+{
+  "source_archives": {
+    "Gharram_R109_Specialist_Referee_Proof_Closure_PRIVATE.zip": "e10227ee1d1d453b18287c7a29f231cddfae6bed85f02298bcc1a41a07f5c524",
+    "Gharram_R106_Independent_Attribution_Continuity_PRIVATE.zip": "2be87c1bda08a75ac7dd5979741a6fa1eb57aee6d278988eb98aab8118e45110",
+    "Gharram_R102_SourceOrderAudit_AUTHOR_REVIEW_PRIVATE.zip": "3643075e073f207a1648763374b078df3b3e9fef08c025db65970f19cded87d6",
+    "Gharram_R103_Controlled_Replay_and_Submission_Closure_PRIVATE.zip": "2f53e19b7fe7023e7c65cb65bb4928b97638543436ccf3dff292cd6d31114ddd",
+    "Gharram_R78_PairedDecisionAudit_PRIVATE.zip": "2076a5bcf89b4b66f7a7a7092ec3413c67d44ab1a8971f84f7fd15c031df6839",
+    "Gharram_R111_EP1_File5_Complete_PRIVATE.zip": "bf7ab4a1d7bc2226b85fb1359e521732cf3703f23eb706e752e709697953beb9"
+  },
+  "nested_source_r92_sha256": "eae54fce1e5e5f5671213efc344a636d2cea461691448a3ad8ae6d8a6abeee39",
+  "ep1_source_sha256": "23594beac58cda3640767fc0988230e4064e8a6439299447a356b4cf53930a7a",
+  "copied_and_adapted_members": {
+    "finite_boundary_oracle.py": {
+      "archive_member": "audit/finite_boundary_oracle.py",
+      "sha256": "39f3cf51d36e25d53bb72618a1722bce5e52e8bf54a17580fe787de36ea40507"
+    },
+    "reference/finite_boundary.json": {
+      "archive_member": "audit/Finite_Boundary_QA.json",
+      "sha256": "e4a4869ec3c01f24bfe91d15f5c3edefd744acd1901f2e2e280707d0d296f096"
+    },
+    "shared_tie_oracle.py": {
+      "archive_member": "audit/code/independent_checks_portable.py",
+      "sha256": "b6d092a4fee57197096adac922ac48e559404d15fcbab2ca0ff213eefb0e65ec",
+      "adaptation": "Only original synthetic test body; removed private continuity checks, added standalone JSON output."
+    },
+    "audit_source_order.py": {
+      "archive_member": "audit/code/audit_source_order.py",
+      "sha256": "7a9799be0a66ff430fd36b937789d8f396109697d9d1ea568b1986fa4e36009b"
+    },
+    "reference/source_order_QA.json": {
+      "archive_member": "audit/results/QA.json",
+      "sha256": "b4fa2103958e8d383bb2f831d0b6ab57ae9c52ab6d3ad7f46185bca34566b1e9"
+    },
+    "reference/source_order_per_metal.csv": {
+      "archive_member": "audit/results/per_metal_summary.csv",
+      "sha256": "5fd66caf920a4c4f73f97a8c29a48b2fecb289be08b06fab947a99a8281c93c7"
+    },
+    "reference/source_order_budget_vectors.csv": {
+      "archive_member": "audit/results/budget_vectors.csv",
+      "sha256": "5225990f84ac9f58b91c3004b0460306fd2436f42a18159e3672ebd30b15ff3a"
+    },
+    "reference/r92_budget_weight_summary.csv": {
+      "archive_member": "results/budget_weight_summary.csv",
+      "sha256": "d08ac42bd0304775fba03a68356d46542194dc487358d4fda5aa660f06648e32"
+    },
+    "reference/r92_budget_vectors.csv": {
+      "archive_member": "results/budget_vectors.csv",
+      "sha256": "4f8a952e3ff8aa948938b6a4afdc3787af6bca9af34df38b1c20a8b2b02a8a79"
+    },
+    "reference/r92_common_batch_sensitivity.csv": {
+      "archive_member": "results/common_batch_sensitivity.csv",
+      "sha256": "2ee36c966ac6739fb90acaff5840d141f3abefa8293ad40b0959a77fd83d94e8"
+    },
+    "reference/r92_rank_reselect_central.csv": {
+      "archive_member": "results/rank_reselect_central.csv",
+      "sha256": "941faed79b9a3b09adfaa09e227147844f56013dd10ceef3c32cfa026ccbe968"
+    },
+    "reference/r92_rank_reselect_summary.csv": {
+      "archive_member": "results/rank_reselect_summary.csv",
+      "sha256": "709f22568ee697cbc7453f2b7410cc14530940ef7fdbd8ea13c293cafc4535db"
+    },
+    "controlled_replay/r78_audit.py": {
+      "archive_member": "code/audit.py",
+      "sha256": "232524b2d53526f39f6dc50127b4d7fc9ca061760e34e4f302d305c36176f878"
+    },
+    "controlled_replay/r78_stronger_gate.py": {
+      "archive_member": "code/stronger_gate.py",
+      "sha256": "941ff786c1346ca85d01913ad173f81fbe527903d75f7f7a865d6628e1e67f99"
+    },
+    "controlled_replay/verify_replay.py": {
+      "archive_member": "verify_replay.py",
+      "sha256": "8aa844e88f2fde577a65410a383975b29ca85f67ed341298369117005cc1ceb2"
+    },
+    "reference/controlled_replay_QA.json": {
+      "archive_member": "REPLAY_QA.json",
+      "sha256": "8a7e143689497d5cd27185138b206d2d61a0886d15bec8208dd69259527a4caa"
+    },
+    "plots/regenerate_review_figures.py": {
+      "archive_member": "regenerate_review_figures.py",
+      "sha256": "9182af090b857fb753058455a3ade73bccb7df8814603a075f936c351ee1cfb2"
+    },
+    "plots/figure_inputs/PROVENANCE.json": {
+      "archive_member": "figure_inputs/PROVENANCE.json",
+      "sha256": "043d7c6637a14a69d750a718d6747b78cdc47b2762947b596e101461b50c72c0"
+    },
+    "plots/figure_inputs/individual_display.csv": {
+      "archive_member": "figure_inputs/individual_display.csv",
+      "sha256": "5836563acfc54d2bdeae041ac1800a265a15799331d206ba977c98072cf67ed7"
+    },
+    "plots/figure_inputs/rank_reselect_central.csv": {
+      "archive_member": "figure_inputs/rank_reselect_central.csv",
+      "sha256": "941faed79b9a3b09adfaa09e227147844f56013dd10ceef3c32cfa026ccbe968"
+    },
+    "plots/figure_inputs/rank_reselect_summary.csv": {
+      "archive_member": "figure_inputs/rank_reselect_summary.csv",
+      "sha256": "709f22568ee697cbc7453f2b7410cc14530940ef7fdbd8ea13c293cafc4535db"
+    },
+    "plots/figure_inputs/workload_summary.csv": {
+      "archive_member": "figure_inputs/workload_summary.csv",
+      "sha256": "143297387db8d49568245b656992323316908a8397c1db169c78177f8e0ce65e"
+    }
+  },
+  "workload_input_identity": "Exact copy of existing public r94_aggregate_reference.csv; duplicated only to permit the original plotting script to run with its original directory structure.",
+  "scope": "Original code, author-owned aggregate results, and synthetic checks only; no protected archives or third-party raw data."
+}

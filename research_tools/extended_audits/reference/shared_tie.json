@@ -1,0 +1,11 @@
+{
+  "synthetic_oracles": {
+    "weight_ratio_sign": 300,
+    "paired_cutoff_recall": 619,
+    "paired_state_sets": 300,
+    "release_endpoints": 1200,
+    "shared_tie_graph": 300
+  },
+  "sum_checks": 2719,
+  "scope": "Synthetic finite implementation checks; no empirical recalculation or physical validation."
+}

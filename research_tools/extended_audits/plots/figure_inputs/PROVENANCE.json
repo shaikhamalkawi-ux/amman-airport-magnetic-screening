@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "individual_display.csv": "R90 individual_case_summary.csv and individual_deletion_summary.csv (Amman); R103 main_recall, main_expanded, main_joint tables (Al-Karak printed values)",
+    "rank_reselect_central.csv": "R92 aggregate",
+    "rank_reselect_summary.csv": "R92 aggregate",
+    "workload_summary.csv": "R94 summary.csv exact aggregate, all 576 cells"
+  },
+  "parent_archives": {
+    "35a_R90_ChemicalSourceRobustness_RESEARCH_ONLY.zip": "8a6353f2a0429285207abfd9fa38ed02e08139c1f431d996ecade0db03695c83",
+    "35a_R92_CadmiumIndependentScientificCore_RESEARCH_ONLY.zip": "eae54fce1e5e5f5671213efc344a636d2cea461691448a3ad8ae6d8a6abeee39",
+    "Gharram_R94_ExactRankWorkloadClosure_AUTHOR_REVIEW_PRIVATE.zip": "a722f6643b7593ff47a85eaa655cd163427ea402921677c41042660119239c7c"
+  },
+  "qa": {
+    "individual_rows_checked_against_printed_tables": 12,
+    "workload_cells_checked": 576,
+    "setting_contrasts": 48,
+    "positive_savings": 375,
+    "joint_pass": 0,
+    "no_new_model_fit": true
+  }
+}

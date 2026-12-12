@@ -1,0 +1,10 @@
+metal,full_44_pairs,full_44_reversals,full_44_published_tied_pairs,admitted_43_pairs,admitted_43_reversals,admitted_43_published_tied_pairs,full_43_all_k_compatible,full_43_all_k_compatible_ambiguous,quarter_cells,quarter_compatible,quarter_compatible_unique,quarter_compatible_ambiguous,quarter_incompatible,all_outer_k_cells,all_outer_k_compatible,all_outer_k_compatible_ambiguous,budget_cells,budget_compatible,budget_compatible_unique,budget_compatible_ambiguous,budget_incompatible
+Fe,946,0,4,903,0,4,43,4,45,45,44,1,0,387,387,4,1260,1260,1252,8,0
+Zn,946,0,31,903,0,31,43,18,45,45,38,7,0,387,387,51,1260,1260,1076,184,0
+Cu,946,0,13,903,0,11,43,11,45,45,45,0,0,387,387,11,1260,1260,1239,21,0
+Cr,946,0,19,903,0,18,43,14,45,45,43,2,0,387,387,26,1260,1260,1199,61,0
+Co,946,0,32,903,0,32,43,20,45,45,44,1,0,387,387,50,1260,1260,1138,122,0
+Ni,946,0,19,903,0,18,43,12,45,45,45,0,0,387,387,32,1260,1260,1181,79,0
+Mn,946,0,13,903,0,12,43,11,45,45,42,3,0,387,387,27,1260,1260,1166,94,0
+Pb,946,0,34,903,0,33,43,18,45,45,36,9,0,387,387,50,1260,1260,1016,244,0
+Cd,946,195,80,903,156,76,1,0,45,21,18,3,24,387,204,61,1260,588,434,154,672

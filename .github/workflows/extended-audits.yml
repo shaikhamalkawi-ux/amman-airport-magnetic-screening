@@ -1,0 +1,31 @@
+name: Extended exact-bound and aggregate plot checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research_tools/extended_audits/**'
+      - '.github/workflows/extended-audits.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research_tools/extended_audits/**'
+      - '.github/workflows/extended-audits.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned plotting dependencies
+        run: python -m pip install numpy==2.3.5 matplotlib==3.10.8
+      - name: Check manifests, finite mathematical oracles, and aggregate plots
+        run: python research_tools/extended_audits/verify_public_extension.py --plots

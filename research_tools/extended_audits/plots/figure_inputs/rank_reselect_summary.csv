@@ -1,0 +1,17 @@
+objective,convention,comparison,scope,cases,equal,ratio_1p5,ratio_2,all_case_vectors
+MAE,float,expanded,quarter,80,71,62,33,0
+MAE,float,expanded,full,2240,1378,1029,700,0
+MAE,float,frequency,quarter,80,19,6,2,0
+MAE,float,frequency,full,2240,223,64,20,0
+MAE,integer,expanded,quarter,80,73,62,36,0
+MAE,integer,expanded,full,2240,1407,1041,712,0
+MAE,integer,frequency,quarter,80,21,6,2,0
+MAE,integer,frequency,full,2240,235,64,20,0
+REC,float,expanded,quarter,80,6,3,2,0
+REC,float,expanded,full,2240,343,145,68,0
+REC,float,frequency,quarter,80,51,32,28,0
+REC,float,frequency,full,2240,1137,824,663,0
+REC,integer,expanded,quarter,80,9,3,3,0
+REC,integer,expanded,full,2240,342,133,60,0
+REC,integer,frequency,quarter,80,49,32,28,0
+REC,integer,frequency,full,2240,1140,811,654,0
