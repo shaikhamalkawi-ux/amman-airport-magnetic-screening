@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "seed": 11339,
+  "cap": 200000,
+  "repeat": 5,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing": "wall perf_counter, median/min/max of 5, preindexed inputs; GC before calls; separate tracemalloc call, Python allocations only",
+  "modes": {
+    "states_only": "same explicit sets, no witness materialization; direct still internally constructs compact descriptors",
+    "witness_capable": "both support one witness per state; compact descriptors versus materialized reference",
+    "all_witnesses": "both return one materialized witness per attainable state, not all admissible targets"
+  },
+  "rows": 27
+}

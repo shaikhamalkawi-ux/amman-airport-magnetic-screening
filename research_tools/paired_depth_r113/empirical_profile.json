@@ -1,0 +1,1090 @@
+{
+  "status": "PASS",
+  "scope": "frozen order-pair appearances, each target family counted once per order pair; P and V counts span three recall thresholds; repeated records not independent. Times for same explicit P/V sets with preindexed Family inputs, no witness output, 3 alternating trials per analysis group.",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "groups": [
+    {
+      "source": "Amman",
+      "scenario": "R94",
+      "grouping": "two-block",
+      "hold": "2",
+      "batches": 45,
+      "order_pairs": 2160,
+      "target_family_appearances": 17280,
+      "unique": 17280,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 17280
+      },
+      "membership_count_hist": {
+        "1": 17280
+      },
+      "joint_membership_hist": {
+        "1": 2160
+      },
+      "P_hist": {
+        "1": 51840
+      },
+      "V_hist": {
+        "1": 6480
+      },
+      "enum_s": [
+        0.13100424999993265,
+        0.14413350600011654,
+        0.13063145899991468
+      ],
+      "direct_s": [
+        0.11164968100001715,
+        0.11365606399999706,
+        0.12569680299998254
+      ],
+      "enum_median_s": 0.13100424999993265,
+      "direct_median_s": 0.11365606399999706
+    },
+    {
+      "source": "Banjarmasin_HOLD",
+      "scenario": "R74_primary",
+      "grouping": "source_group",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 6,
+      "target_family_appearances": 24,
+      "unique": 22,
+      "ambiguous": 2,
+      "tie_size_hist": {
+        "1": 22,
+        "2": 2
+      },
+      "membership_count_hist": {
+        "1": 22,
+        "2": 2
+      },
+      "joint_membership_hist": {
+        "1": 4,
+        "2": 2
+      },
+      "P_hist": {
+        "1": 66,
+        "2": 6
+      },
+      "V_hist": {
+        "1": 12,
+        "2": 6
+      },
+      "enum_s": [
+        0.00017983899988394114,
+        0.0003872099998716294,
+        0.00016769900003055227
+      ],
+      "direct_s": [
+        0.00031697500003247114,
+        0.0004209999999602587,
+        0.0003235239998957695
+      ],
+      "enum_median_s": 0.00017983899988394114,
+      "direct_median_s": 0.0003235239998957695
+    },
+    {
+      "source": "Belgium",
+      "scenario": "all45_scope_stress",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 4,
+      "order_pairs": 12,
+      "target_family_appearances": 60,
+      "unique": 48,
+      "ambiguous": 12,
+      "tie_size_hist": {
+        "1": 27,
+        "2": 18,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "7": 3
+      },
+      "membership_count_hist": {
+        "1": 48,
+        "2": 6,
+        "10": 3,
+        "21": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "4": 3,
+        "10": 3,
+        "21": 3
+      },
+      "P_hist": {
+        "1": 153,
+        "2": 12,
+        "3": 6,
+        "4": 3,
+        "6": 5,
+        "8": 1
+      },
+      "V_hist": {
+        "1": 27,
+        "2": 3,
+        "3": 6
+      },
+      "enum_s": [
+        0.0014689700001326855,
+        0.0013795990000744496,
+        0.0013572609998391272
+      ],
+      "direct_s": [
+        0.011409248000063599,
+        0.010964887999989514,
+        0.011157334000017727
+      ],
+      "enum_median_s": 0.0013795990000744496,
+      "direct_median_s": 0.011157334000017727
+    },
+    {
+      "source": "Belgium",
+      "scenario": "all45_scope_stress",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 66,
+      "ambiguous": 9,
+      "tie_size_hist": {
+        "1": 51,
+        "2": 15,
+        "3": 9
+      },
+      "membership_count_hist": {
+        "1": 66,
+        "2": 3,
+        "3": 6
+      },
+      "joint_membership_hist": {
+        "1": 6,
+        "2": 3,
+        "3": 6
+      },
+      "P_hist": {
+        "1": 213,
+        "2": 10,
+        "3": 2
+      },
+      "V_hist": {
+        "1": 41,
+        "2": 4
+      },
+      "enum_s": [
+        0.0009798129999580851,
+        0.0008531259998107998,
+        0.0007855199999085016
+      ],
+      "direct_s": [
+        0.005301984999960041,
+        0.005055459999994127,
+        0.004543781999927887
+      ],
+      "enum_median_s": 0.0008531259998107998,
+      "direct_median_s": 0.005055459999994127
+    },
+    {
+      "source": "Belgium",
+      "scenario": "nonres45",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 39,
+      "ambiguous": 6,
+      "tie_size_hist": {
+        "1": 18,
+        "2": 12,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "7": 3
+      },
+      "membership_count_hist": {
+        "1": 39,
+        "10": 3,
+        "21": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "10": 3,
+        "21": 3
+      },
+      "P_hist": {
+        "1": 117,
+        "2": 1,
+        "3": 2,
+        "4": 7,
+        "6": 3,
+        "7": 2,
+        "8": 1,
+        "9": 2
+      },
+      "V_hist": {
+        "1": 18,
+        "2": 3,
+        "3": 6
+      },
+      "enum_s": [
+        0.001199157999963063,
+        0.0011775079999551963,
+        0.0011310319998756313
+      ],
+      "direct_s": [
+        0.006451256999980615,
+        0.006012962999875526,
+        0.007063419999894904
+      ],
+      "enum_median_s": 0.0011775079999551963,
+      "direct_median_s": 0.006451256999980615
+    },
+    {
+      "source": "Belgium",
+      "scenario": "nonres45",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 54,
+      "ambiguous": 21,
+      "tie_size_hist": {
+        "1": 51,
+        "2": 12,
+        "3": 6,
+        "4": 6
+      },
+      "membership_count_hist": {
+        "1": 54,
+        "2": 9,
+        "3": 6,
+        "4": 3,
+        "6": 3
+      },
+      "joint_membership_hist": {
+        "2": 3,
+        "3": 3,
+        "4": 3,
+        "6": 3,
+        "12": 3
+      },
+      "P_hist": {
+        "1": 186,
+        "2": 23,
+        "3": 8,
+        "4": 3,
+        "5": 5
+      },
+      "V_hist": {
+        "1": 29,
+        "2": 16
+      },
+      "enum_s": [
+        0.0011731949998647906,
+        0.001222921000135102,
+        0.0011115349998362944
+      ],
+      "direct_s": [
+        0.008293378000189477,
+        0.00915567199990619,
+        0.012199211000051946
+      ],
+      "enum_median_s": 0.0011731949998647906,
+      "direct_median_s": 0.00915567199990619
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 36,
+      "ambiguous": 9,
+      "tie_size_hist": {
+        "1": 24,
+        "2": 6,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "6": 3
+      },
+      "membership_count_hist": {
+        "1": 36,
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "joint_membership_hist": {
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "P_hist": {
+        "1": 111,
+        "2": 4,
+        "3": 6,
+        "4": 4,
+        "5": 6,
+        "6": 2,
+        "9": 2
+      },
+      "V_hist": {
+        "1": 16,
+        "2": 5,
+        "3": 6
+      },
+      "enum_s": [
+        0.0012049179999849002,
+        0.0012236580000717368,
+        0.0011222569999063126
+      ],
+      "direct_s": [
+        0.01532194000014897,
+        0.008947868999939601,
+        0.0074396900001829636
+      ],
+      "enum_median_s": 0.0012049179999849002,
+      "direct_median_s": 0.008947868999939601
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 54,
+      "ambiguous": 21,
+      "tie_size_hist": {
+        "1": 48,
+        "2": 18,
+        "3": 6,
+        "4": 3
+      },
+      "membership_count_hist": {
+        "1": 54,
+        "2": 12,
+        "3": 6,
+        "4": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "8": 3,
+        "12": 3
+      },
+      "P_hist": {
+        "1": 191,
+        "2": 23,
+        "3": 11
+      },
+      "V_hist": {
+        "1": 34,
+        "2": 9,
+        "3": 2
+      },
+      "enum_s": [
+        0.0012576999999964755,
+        0.0009109269999498792,
+        0.003305969000166442
+      ],
+      "direct_s": [
+        0.008972204999963651,
+        0.011498480999989624,
+        0.007529456000156642
+      ],
+      "enum_median_s": 0.0012576999999964755,
+      "direct_median_s": 0.008972204999963651
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60_parents_only",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 33,
+      "ambiguous": 12,
+      "tie_size_hist": {
+        "1": 33,
+        "3": 6,
+        "4": 3,
+        "6": 3
+      },
+      "membership_count_hist": {
+        "1": 33,
+        "3": 6,
+        "6": 3,
+        "15": 3
+      },
+      "joint_membership_hist": {
+        "3": 3,
+        "15": 3,
+        "18": 3
+      },
+      "P_hist": {
+        "1": 108,
+        "2": 18,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 4
+      },
+      "V_hist": {
+        "1": 18,
+        "2": 3,
+        "3": 3,
+        "4": 3
+      },
+      "enum_s": [
+        0.0009159410001302604,
+        0.001238517000047068,
+        0.0008722169998236495
+      ],
+      "direct_s": [
+        0.006548771999860037,
+        0.006226704000027894,
+        0.006007683000007091
+      ],
+      "enum_median_s": 0.0009159410001302604,
+      "direct_median_s": 0.006226704000027894
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60_parents_only",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 63,
+      "ambiguous": 12,
+      "tie_size_hist": {
+        "1": 60,
+        "2": 6,
+        "3": 6,
+        "4": 3
+      },
+      "membership_count_hist": {
+        "1": 63,
+        "2": 3,
+        "3": 6,
+        "6": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "2": 3,
+        "3": 6,
+        "6": 3
+      },
+      "P_hist": {
+        "1": 195,
+        "2": 15,
+        "3": 10,
+        "4": 5
+      },
+      "V_hist": {
+        "1": 34,
+        "2": 11
+      },
+      "enum_s": [
+        0.000813914999980625,
+        0.0007613189998210146,
+        0.0007319260000713257
+      ],
+      "direct_s": [
+        0.00261522400001013,
+        0.0028315970000676316,
+        0.0026868390000345244
+      ],
+      "enum_median_s": 0.0007613189998210146,
+      "direct_median_s": 0.0026868390000345244
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60_rankresponse",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 36,
+      "ambiguous": 9,
+      "tie_size_hist": {
+        "1": 24,
+        "2": 6,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "6": 3
+      },
+      "membership_count_hist": {
+        "1": 36,
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "joint_membership_hist": {
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "P_hist": {
+        "1": 111,
+        "2": 6,
+        "3": 6,
+        "4": 4,
+        "5": 4,
+        "6": 2,
+        "9": 2
+      },
+      "V_hist": {
+        "1": 17,
+        "2": 4,
+        "3": 6
+      },
+      "enum_s": [
+        0.001088402000050337,
+        0.0011034569999992527,
+        0.0010728509998898517
+      ],
+      "direct_s": [
+        0.0069986969999717985,
+        0.007065417999911006,
+        0.008780422999961957
+      ],
+      "enum_median_s": 0.001088402000050337,
+      "direct_median_s": 0.007065417999911006
+    },
+    {
+      "source": "Belgium",
+      "scenario": "primary60_rankresponse",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 54,
+      "ambiguous": 21,
+      "tie_size_hist": {
+        "1": 48,
+        "2": 18,
+        "3": 6,
+        "4": 3
+      },
+      "membership_count_hist": {
+        "1": 54,
+        "2": 12,
+        "3": 6,
+        "4": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "8": 3,
+        "12": 3
+      },
+      "P_hist": {
+        "1": 189,
+        "2": 25,
+        "3": 11
+      },
+      "V_hist": {
+        "1": 32,
+        "2": 11,
+        "3": 2
+      },
+      "enum_s": [
+        0.0008780089999618212,
+        0.001207821000207332,
+        0.001166317000070194
+      ],
+      "direct_s": [
+        0.008200497000188989,
+        0.007920815999796105,
+        0.007497946000057709
+      ],
+      "enum_median_s": 0.001166317000070194,
+      "direct_median_s": 0.007920815999796105
+    },
+    {
+      "source": "Belgium",
+      "scenario": "same118_uncorrected60",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 36,
+      "ambiguous": 9,
+      "tie_size_hist": {
+        "1": 24,
+        "2": 6,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "6": 3
+      },
+      "membership_count_hist": {
+        "1": 36,
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "joint_membership_hist": {
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "P_hist": {
+        "1": 111,
+        "2": 4,
+        "3": 7,
+        "4": 6,
+        "5": 4,
+        "6": 1,
+        "9": 2
+      },
+      "V_hist": {
+        "1": 16,
+        "2": 5,
+        "3": 5,
+        "4": 1
+      },
+      "enum_s": [
+        0.0010740120001173636,
+        0.0010796310000387166,
+        0.0012544599999273487
+      ],
+      "direct_s": [
+        0.00684553899986895,
+        0.007143538000036642,
+        0.007878862000097797
+      ],
+      "enum_median_s": 0.0010796310000387166,
+      "direct_median_s": 0.007143538000036642
+    },
+    {
+      "source": "Belgium",
+      "scenario": "same118_uncorrected60",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 54,
+      "ambiguous": 21,
+      "tie_size_hist": {
+        "1": 48,
+        "2": 18,
+        "3": 6,
+        "4": 3
+      },
+      "membership_count_hist": {
+        "1": 54,
+        "2": 12,
+        "3": 6,
+        "4": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "8": 3,
+        "12": 3
+      },
+      "P_hist": {
+        "1": 192,
+        "2": 22,
+        "3": 11
+      },
+      "V_hist": {
+        "1": 34,
+        "2": 9,
+        "3": 2
+      },
+      "enum_s": [
+        0.0026931100001093,
+        0.0011628180000116117,
+        0.0012706620000244584
+      ],
+      "direct_s": [
+        0.007093557999951372,
+        0.009059296000032191,
+        0.008267051000075298
+      ],
+      "enum_median_s": 0.0012706620000244584,
+      "direct_median_s": 0.008267051000075298
+    },
+    {
+      "source": "Belgium",
+      "scenario": "same118_window45",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 3,
+      "order_pairs": 9,
+      "target_family_appearances": 45,
+      "unique": 36,
+      "ambiguous": 9,
+      "tie_size_hist": {
+        "1": 24,
+        "2": 6,
+        "3": 6,
+        "4": 3,
+        "5": 3,
+        "6": 3
+      },
+      "membership_count_hist": {
+        "1": 36,
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "joint_membership_hist": {
+        "3": 3,
+        "10": 3,
+        "15": 3
+      },
+      "P_hist": {
+        "1": 111,
+        "2": 4,
+        "3": 5,
+        "4": 7,
+        "5": 2,
+        "6": 4,
+        "9": 2
+      },
+      "V_hist": {
+        "1": 18,
+        "2": 3,
+        "3": 6
+      },
+      "enum_s": [
+        0.001146447000110129,
+        0.0013915430001816276,
+        0.001149160999830201
+      ],
+      "direct_s": [
+        0.007657569000002695,
+        0.00736197799983529,
+        0.007843061999892598
+      ],
+      "enum_median_s": 0.001149160999830201,
+      "direct_median_s": 0.007657569000002695
+    },
+    {
+      "source": "Belgium",
+      "scenario": "same118_window45",
+      "grouping": "parent5",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 15,
+      "target_family_appearances": 75,
+      "unique": 54,
+      "ambiguous": 21,
+      "tie_size_hist": {
+        "1": 48,
+        "2": 18,
+        "3": 6,
+        "4": 3
+      },
+      "membership_count_hist": {
+        "1": 54,
+        "2": 12,
+        "3": 6,
+        "4": 3
+      },
+      "joint_membership_hist": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "8": 3,
+        "12": 3
+      },
+      "P_hist": {
+        "1": 190,
+        "2": 24,
+        "3": 11
+      },
+      "V_hist": {
+        "1": 34,
+        "2": 11
+      },
+      "enum_s": [
+        0.0009434369999326009,
+        0.0009840810000696365,
+        0.0009878329999537527
+      ],
+      "direct_s": [
+        0.006998699999940072,
+        0.007305770999892047,
+        0.007394561999944926
+      ],
+      "enum_median_s": 0.0009840810000696365,
+      "direct_median_s": 0.007305770999892047
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "land_use",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 35,
+      "target_family_appearances": 140,
+      "unique": 140,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 140
+      },
+      "membership_count_hist": {
+        "1": 140
+      },
+      "joint_membership_hist": {
+        "1": 35
+      },
+      "P_hist": {
+        "1": 420
+      },
+      "V_hist": {
+        "1": 105
+      },
+      "enum_s": [
+        0.0009624980000353389,
+        0.001001849999965998,
+        0.0009223380000094039
+      ],
+      "direct_s": [
+        0.001078766999853542,
+        0.0008462879998205608,
+        0.0008688129998972727
+      ],
+      "enum_median_s": 0.0009624980000353389,
+      "direct_median_s": 0.0008688129998972727
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "land_use",
+      "hold": "2",
+      "batches": 10,
+      "order_pairs": 70,
+      "target_family_appearances": 280,
+      "unique": 280,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 280
+      },
+      "membership_count_hist": {
+        "1": 280
+      },
+      "joint_membership_hist": {
+        "1": 70
+      },
+      "P_hist": {
+        "1": 840
+      },
+      "V_hist": {
+        "1": 210
+      },
+      "enum_s": [
+        0.002891315000169925,
+        0.0029637449999881937,
+        0.002699084999903789
+      ],
+      "direct_s": [
+        0.0029050210000605148,
+        0.002897597999890422,
+        0.002885557999888988
+      ],
+      "enum_median_s": 0.002891315000169925,
+      "direct_median_s": 0.002897597999890422
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "latitude_band",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 35,
+      "target_family_appearances": 140,
+      "unique": 140,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 140
+      },
+      "membership_count_hist": {
+        "1": 140
+      },
+      "joint_membership_hist": {
+        "1": 35
+      },
+      "P_hist": {
+        "1": 420
+      },
+      "V_hist": {
+        "1": 105
+      },
+      "enum_s": [
+        0.0009458449999328877,
+        0.0010520139999243838,
+        0.0010080389999984618
+      ],
+      "direct_s": [
+        0.001067522000084864,
+        0.0010584340000150405,
+        0.0011035120000997267
+      ],
+      "enum_median_s": 0.0010080389999984618,
+      "direct_median_s": 0.001067522000084864
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "latitude_band",
+      "hold": "2",
+      "batches": 10,
+      "order_pairs": 70,
+      "target_family_appearances": 280,
+      "unique": 280,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 280
+      },
+      "membership_count_hist": {
+        "1": 280
+      },
+      "joint_membership_hist": {
+        "1": 70
+      },
+      "P_hist": {
+        "1": 840
+      },
+      "V_hist": {
+        "1": 210
+      },
+      "enum_s": [
+        0.0024336960000255203,
+        0.002642960999992283,
+        0.0024155459998382867
+      ],
+      "direct_s": [
+        0.002601288000050772,
+        0.002798681000058423,
+        0.002569426000036401
+      ],
+      "enum_median_s": 0.0024336960000255203,
+      "direct_median_s": 0.002601288000050772
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "longitude_band",
+      "hold": "1",
+      "batches": 5,
+      "order_pairs": 35,
+      "target_family_appearances": 140,
+      "unique": 140,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 140
+      },
+      "membership_count_hist": {
+        "1": 140
+      },
+      "joint_membership_hist": {
+        "1": 35
+      },
+      "P_hist": {
+        "1": 420
+      },
+      "V_hist": {
+        "1": 105
+      },
+      "enum_s": [
+        0.0010321050001493859,
+        0.0009218589998454263,
+        0.0010572409998985677
+      ],
+      "direct_s": [
+        0.0009547679999286629,
+        0.0009080090001134522,
+        0.0010089170000355807
+      ],
+      "enum_median_s": 0.0010321050001493859,
+      "direct_median_s": 0.0009547679999286629
+    },
+    {
+      "source": "Manipal",
+      "scenario": "R75",
+      "grouping": "longitude_band",
+      "hold": "2",
+      "batches": 10,
+      "order_pairs": 70,
+      "target_family_appearances": 280,
+      "unique": 280,
+      "ambiguous": 0,
+      "tie_size_hist": {
+        "1": 280
+      },
+      "membership_count_hist": {
+        "1": 280
+      },
+      "joint_membership_hist": {
+        "1": 70
+      },
+      "P_hist": {
+        "1": 840
+      },
+      "V_hist": {
+        "1": 210
+      },
+      "enum_s": [
+        0.0024536399998851266,
+        0.002181289999953151,
+        0.002488266999989719
+      ],
+      "direct_s": [
+        0.0026492060001146456,
+        0.0024369879999994737,
+        0.0031362199999875884
+      ],
+      "enum_median_s": 0.0024536399998851266,
+      "direct_median_s": 0.0026492060001146456
+    }
+  ],
+  "amman_budget": {
+    "batches": 45,
+    "size_hist": {
+      "5": 1,
+      "6": 5,
+      "13": 2,
+      "14": 1,
+      "3": 5,
+      "11": 11,
+      "4": 10,
+      "12": 5,
+      "10": 2,
+      "19": 2,
+      "18": 1
+    },
+    "min": "1/4",
+    "max": "2/5",
+    "equal_batch_mean": "796009/2800980",
+    "min_pct": 25.0,
+    "max_pct": 40.0,
+    "mean_pct": 28.41894622596377
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "counts": {
+    "lower_bound_witnesses": 1925,
+    "lower_bound_exhaustive_families": 105,
+    "large_formula_checks": 4,
+    "join_witness_checks": 128665,
+    "join_count_oracle_checks": 600,
+    "dense_branch_checks": 571
+  },
+  "seed": 1132026,
+  "seconds": 0.5048915990000751,
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "example": {
+    "(2, 4)": [
+      "A",
+      "B"
+    ],
+    "(3, 2)": [
+      "A",
+      "C"
+    ],
+    "(4, 5)": [
+      "A",
+      "D"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+name: Paired depth and standalone v2.2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'research_tools/paired_depth_r113/**'
+      - 'docs/target-certification-v22/**'
+      - '.github/workflows/paired-depth-r113.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mathematical:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research_tools/paired_depth_r113
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python test_depth.py
+      - run: python closure_tests.py
+      - run: python test_js.py && node test_js.js
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: |
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chromium
+      - run: python research_tools/paired_depth_r113/test_browser.py --require-file

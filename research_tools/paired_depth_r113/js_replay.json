@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "single_metal_cross_language": 1000,
+  "all_witnesses": 1956,
+  "merge_comparisons": 500,
+  "node": "v22.16.0"
+}

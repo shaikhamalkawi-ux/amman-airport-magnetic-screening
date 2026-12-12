@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "synthetic algorithm tests; no environmental observations",
+  "seed": 1122026,
+  "exhaustive_scope": "all relative permutations and ternary target partitions n=1..4, all valid k and q",
+  "counts": {
+    "exhaustive_single": 9590,
+    "candidate_pairs_compared": 352716,
+    "witnesses": 18950,
+    "release_checks": 52328,
+    "random_single": 2000,
+    "merge_witnesses": 59868,
+    "merge_checks": 1225,
+    "multimetal_component": 1492,
+    "joint_state_checks": 500,
+    "joint_witnesses": 1256,
+    "joint_release_checks": 2000,
+    "rejected_inputs": 8
+  },
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seconds": 1.016109816000153
+}
